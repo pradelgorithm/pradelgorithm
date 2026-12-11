@@ -37,11 +37,13 @@ When I hit a bug in a project I use, I try to reduce it to a small case a mainta
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit.png">
-  <img src="./assets/toolkit.gif" width="1200" alt="My daily AI tools, agent skills, and development stack.">
+  <img src="./assets/toolkit.gif" width="1200" alt="Logos for my AI tools, agent skills, and 18 technologies across APIs, apps, data, and infrastructure.">
 </picture>
 
 - **AI tools** · Claude Code, Gemini, Cursor, [Orca](https://orca.dev), and Codex
 - **Agent skills** · [Impeccable](https://impeccable.style), [Matt Pocock’s skills](https://github.com/mattpocock/skills), and [OpenSpec](https://openspec.dev)
-- **Stack** · TypeScript with [Hono](https://hono.dev) and [Fastify](https://fastify.dev), Python with [Pydantic AI](https://ai.pydantic.dev), and Rust
+- **API and runtime** · TypeScript, [Hono](https://hono.dev), [Fastify](https://fastify.dev), Node.js, Python, [Pydantic AI](https://ai.pydantic.dev)
+- **Apps and data** · React, Next.js, Vite, PostgreSQL, Redis, Mastra
+- **Systems and infrastructure** · Rust, Docker, Terraform, AWS, Azure, GitHub Actions
 
-Tool marks from [Simple Icons](https://github.com/simple-icons/simple-icons) and [Orca](https://github.com/stablyai/orca).
+Toolkit artwork includes marks from [Simple Icons](https://github.com/simple-icons/simple-icons) and [Skill Icons](https://github.com/tandpfun/skill-icons). Matt Pocock’s skills use the [AI Hero mark](https://www.aihero.dev/skills).
