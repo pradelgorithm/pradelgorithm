@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-hours.png">
-  <img src="./assets/after-hours.gif" width="1200" alt="Lucas Pradel, AI Product Lead at Sear and software engineer, against a pixel-art sunset.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/drift.png">
+  <img src="./assets/drift.gif" width="1200" alt="Lucas Pradel, AI Product Lead at Sear and software engineer. Seen from above, a traveler and cat drift on a raft among koi and water lilies.">
 </picture>
 
 # Lucas Pradel
@@ -13,7 +13,7 @@ I’m an **AI Product Lead at Sear** and a software engineer. I plan the roadmap
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects.png">
-  <img src="./assets/projects.gif" width="1200" alt="RustDisplay and OpenAURA, two projects I built.">
+  <img src="./assets/projects-loop.gif" width="1200" alt="RustDisplay and OpenAURA, two projects I built.">
 </picture>
 
 - **[RustDisplay](https://github.com/pradelgorithm/RustDisplay)** · A USB display driver for macOS with a native menu bar app.
@@ -23,7 +23,7 @@ I’m an **AI Product Lead at Sear** and a software engineer. I plan the roadmap
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions.png">
-  <img src="./assets/contributions.gif" width="1200" alt="Mastra and Chatwoot logos, two open-source projects I contribute to.">
+  <img src="./assets/contributions-loop.gif" width="1200" alt="Mastra and Chatwoot logos, two open-source projects I contribute to.">
 </picture>
 
 When I hit a bug in a project I use, I try to reduce it to a small case a maintainer can run.
@@ -37,7 +37,7 @@ When I hit a bug in a project I use, I try to reduce it to a small case a mainta
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit.png">
-  <img src="./assets/toolkit.gif" width="1200" alt="Logos for my AI tools, agent skills, and 18 technologies across APIs, apps, data, and infrastructure.">
+  <img src="./assets/toolkit-loop.gif" width="1200" alt="Logos for my AI tools, agent skills, and 18 technologies across APIs, apps, data, and infrastructure.">
 </picture>
 
 - **AI tools** · Claude Code, Gemini, Cursor, [Orca](https://orca.dev), and Codex
